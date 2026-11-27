@@ -48,7 +48,7 @@ export default function HeroSection() {
     >
       {/* Detailed Small Blue Nature Elements Falling From Top to Bottom (Home Section Only) */}
       <div className="absolute inset-0 pointer-events-none overflow-hidden select-none" aria-hidden="true">
-        
+
         {/* Falling Particle 1: Detailed Blue Leaf (Left) */}
         <div className="absolute top-0 left-[6%] animate-nature-fall-1" style={{ animationDelay: '0s' }}>
           <svg className="w-4 h-4 text-sky-400 drop-shadow-xs" viewBox="0 0 24 24" fill="none">
@@ -119,10 +119,10 @@ export default function HeroSection() {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
-          
+
           {/* Left Column: Enters From LEFT (Simultaneous Entrance) */}
-          <div className="lg:col-span-7 flex flex-col items-start text-left animate-slide-in-left">
-            
+          <div className="order-2 lg:order-1 lg:col-span-7 flex flex-col items-start text-left animate-slide-in-left">
+
             {/* 1. Role Badge */}
             <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/75 backdrop-blur-md border border-white/85 text-xs sm:text-sm font-semibold text-[#2D1B69] mb-5 shadow-2xs">
               <span className="w-2 h-2 rounded-full bg-[#2D1B69] animate-pulse" />
@@ -151,8 +151,7 @@ export default function HeroSection() {
 
             {/* 4. Sub-headline Narrative */}
             <p className="text-base sm:text-lg text-[#475569] leading-relaxed max-w-[62ch] mb-9 font-normal">
-              Pengembang antarmuka web modern yang berdedikasi menciptakan pengalaman pengguna yang cepat,
-              estetis, dan responsif melalui kode yang bersih serta arsitektur komponen yang terstruktur.
+              Mahasiswa Fakultas Teknik di Universitas Negeri Semarang jurusan Pendidikan Teknik Informatika dan Komputer.
             </p>
 
             {/* 5. Action Buttons */}
@@ -196,11 +195,11 @@ export default function HeroSection() {
           </div>
 
           {/* Right Column: Enters From RIGHT (Simultaneous Entrance with Left Side) */}
-          <div className="lg:col-span-5 flex items-center justify-center lg:justify-end animate-slide-in-right">
-            
+          <div className="order-1 lg:order-2 lg:col-span-5 flex items-center justify-center lg:justify-end animate-slide-in-right">
+
             {/* Flex Container: Profile Photo with Framework Icons Flanking the RIGHT SIDE with Generous Spacing */}
             <div className="flex items-center gap-6 sm:gap-8 lg:gap-9">
-              
+
               {/* Profile Photo Card (Plain, Clean, Detached from Icons) */}
               <div className="w-[240px] sm:w-[280px] md:w-[310px] aspect-square rounded-3xl overflow-hidden shadow-xl border-2 border-white/85 bg-white/40 shrink-0 transition-transform duration-300 hover:scale-[1.01]">
                 <img
@@ -216,7 +215,7 @@ export default function HeroSection() {
                 className="flex flex-col gap-6 sm:gap-7 shrink-0 select-none items-center"
                 aria-label="Framework Frontend Favorit"
               >
-                
+
                 {/* 1. React.js: Memutar (Spinning 360°, Tanpa Box Putih) */}
                 <div
                   className="animate-spin-slow hover:scale-125 transition-transform duration-200 cursor-pointer"
