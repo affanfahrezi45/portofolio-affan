@@ -23,7 +23,7 @@ export default function ProjectsSection() {
         { icon: '🤍', title: 'Arsitektur Komponen Reaktif', desc: 'Navigasi modular dengan transisi halus berbasis React.' },
       ],
       techStack: ['React.js', 'Tailwind CSS', 'Vite', 'CSS Animations', 'Theme Toggle', 'Responsive Layout'],
-      githubUrl: 'https://github.com/affanfahrezi45',
+      githubUrl: 'https://github.com/affanfahrezi45/florisastoria',
     },
     {
       id: '02',
@@ -44,7 +44,7 @@ export default function ProjectsSection() {
         { icon: '⚡', title: 'Performa Kilat Next.js (SSR/SSG)', desc: 'Pemuatan halaman instan dengan tata letak minimalis bernuansa hangat (warm sand aesthetic).' },
       ],
       techStack: ['React.js', 'Next.js', 'Tailwind CSS', 'SSR / SSG', 'REST API', 'Dynamic Search', 'Responsive Design'],
-      githubUrl: 'https://github.com/affanfahrezi45',
+      githubUrl: 'https://github.com/affanfahrezi45/katalog-umkm',
     },
   ]
 
@@ -55,7 +55,7 @@ export default function ProjectsSection() {
       aria-label="Proyek dan Hasil Karya Frontend"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
+
         {/* Section Header */}
         <div className="flex flex-col items-start mb-12">
           <span className="text-xs font-mono font-semibold uppercase tracking-widest text-[#2D1B69] mb-2 px-3.5 py-1 rounded-full bg-white/70 backdrop-blur-md border border-white/80 shadow-2xs">
@@ -77,11 +77,11 @@ export default function ProjectsSection() {
               className="p-6 sm:p-8 lg:p-10 rounded-3xl bg-white/65 backdrop-blur-md border border-white/85 shadow-md hover:shadow-lg transition-all duration-300 group"
             >
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-                
+
                 {/* Left Column: Interactive Project Preview / Browser Mockup */}
                 <div className="lg:col-span-7">
                   <div className="rounded-2xl overflow-hidden border border-white/90 bg-white/90 shadow-sm transition-all duration-300 group-hover:shadow-md">
-                    
+
                     {/* Browser Mockup Top Bar */}
                     <div className="px-4 py-2.5 bg-slate-100/90 border-b border-slate-200/80 flex items-center justify-between gap-3 select-none">
                       <div className="flex items-center gap-1.5">
@@ -130,7 +130,7 @@ export default function ProjectsSection() {
                 {/* Right Column: Project Narrative & Details */}
                 <div className="lg:col-span-5 flex flex-col justify-between">
                   <div>
-                    
+
                     {/* Badge Category & Status */}
                     <div className="flex flex-wrap items-center gap-2 mb-3.5">
                       <span className="font-mono text-xs font-bold px-2.5 py-1 rounded-md bg-[#2D1B69] text-white shadow-2xs">
