@@ -9,54 +9,42 @@ import Footer from './components/Footer'
 
 export default function App() {
   return (
-    <div className="min-h-screen flex flex-col text-[#0F172A]">
-      {/* Header & Sticky Navigation (Direct Entrance Animation) */}
+    <div className="min-h-screen flex flex-col bg-[#FFF5EC] text-[#3A1F1D]">
       <Navbar />
 
-      {/* Main Content Area */}
       <main className="flex-1">
-        {/* Section 1: Hero Section with Direct Staggered Entrance, Casual Typing & Right-Side Icons */}
         <HeroSection />
-
-        {/* Section 2: About Me Narrative */}
         <AboutSection />
 
-        {/* Section 3: Tech Stack & Keahlian */}
         <section
           id="skills"
-          className="py-16 md:py-24 relative"
+          className="py-20 md:py-28 border-t border-[#FAD7BD]/75"
           aria-label="Keahlian dan Tech Stack Frontend"
         >
-          {/* Section Main Header */}
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-2">
-            <div className="flex flex-col items-start">
-              <span className="text-xs font-mono font-semibold uppercase tracking-widest text-[#2D1B69] mb-2 px-3.5 py-1 rounded-full bg-white/70 backdrop-blur-md border border-white/80 shadow-2xs">
-                Keahlian & Penguasaan Teknologi
-              </span>
-              <h2 className="text-3xl sm:text-4xl font-extrabold text-[#0F172A] tracking-tight">
-                Tech Stack Frontend
-              </h2>
-              <p className="text-base sm:text-lg text-[#475569] mt-2 max-w-[65ch]">
-                Kumpulan teknologi, framework, dan pustaka frontend yang saya gunakan dalam membangun antarmuka web yang interaktif, aksesibel, dan berkinerja tinggi.
+          <div className="max-w-6xl mx-auto px-5 sm:px-8">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-end mb-14">
+              <div className="lg:col-span-7">
+                <p className="font-mono-label text-xs uppercase tracking-[0.18em] text-[#3A1F1D]/60 mb-3">
+                  02 / Tech Stack
+                </p>
+                <h2 className="font-editorial text-4xl sm:text-5xl lg:text-6xl text-[#3A1F1D] leading-[1.05]">
+                  Alat yang saya pakai <span className="italic text-[#E06D44]">sehari-hari.</span>
+                </h2>
+              </div>
+              <p className="lg:col-span-5 text-sm sm:text-base text-[#3A1F1D]/75 leading-relaxed">
+                Fokus di ekosistem React dan CSS modern untuk menjaga antarmuka tetap cepat, rapi, dan mudah dirawat.
               </p>
             </div>
           </div>
 
-          {/* Infinite Marquee */}
           <TechMarquee />
-
-          {/* Categorized Tech Stack Grid */}
           <TechCategories />
         </section>
 
-        {/* Section 4: Portofolio & Proyek Pilihan (Showcase Hasil Karya) */}
         <ProjectsSection />
-
-        {/* Section 5: Contact Section (Lets Connect & Interactive Message Form) */}
         <ContactSection />
       </main>
 
-      {/* Footer Section */}
       <Footer />
     </div>
   )
