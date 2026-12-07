@@ -38,7 +38,7 @@ export default function ContactSection() {
       className="py-16 md:py-24 relative overflow-hidden"
       aria-label="Kontak dan Kolaborasi"
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-5xl mx-auto px-6 sm:px-10 lg:px-12">
         
         {/* Main 2-Column Grid matching reference layout */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
@@ -48,17 +48,17 @@ export default function ContactSection() {
             <div>
               {/* Category Label */}
               <span className="font-mono text-xs font-bold tracking-widest text-[#2D1B69] uppercase mb-2 block">
-                CONTACTS
+                Kontak
               </span>
 
               {/* Big Heading */}
-              <h2 className="text-4xl sm:text-5xl font-extrabold text-[#0F172A] tracking-tight mb-4">
-                Lets Connect
+              <h2 className="text-3xl sm:text-4xl font-extrabold text-[#0F172A] tracking-tight mb-4">
+                Hubungi Saya
               </h2>
 
               {/* Description */}
-              <p className="text-base sm:text-lg text-[#475569] leading-relaxed mb-8 max-w-[50ch] font-normal">
-                Tertarik untuk kolaborasi, magang, proyek, atau sekadar ngobrol soal teknologi dan web frontend? Jangan ragu untuk menghubungi saya.
+              <p className="text-base text-[#475569] leading-relaxed mb-8 max-w-[48ch] font-normal">
+                Terbuka untuk kesempatan magang, proyek web, atau diskusi seputar pengembangan frontend.
               </p>
             </div>
 
@@ -181,9 +181,8 @@ export default function ContactSection() {
 
               {/* Success Notification Alert */}
               {isSubmitted && (
-                <div className="p-3.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs sm:text-sm flex items-center gap-2">
-                  <span>✓</span>
-                  <span>Terima kasih! Pesan Anda telah siap dikirim ke email Affan.</span>
+                <div className="p-3.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs sm:text-sm">
+                  Terima kasih, aplikasi email kamu akan terbuka untuk mengirim pesan ini.
                 </div>
               )}
 
@@ -192,7 +191,7 @@ export default function ContactSection() {
                 type="submit"
                 className="w-full py-4 px-6 rounded-full text-base font-semibold text-white bg-gradient-to-r from-[#211640] to-[#3B1F66] hover:from-[#191032] hover:to-[#2F1853] shadow-md hover:shadow-lg transition-all duration-200 active:scale-98 flex items-center justify-center gap-2 cursor-pointer mt-1"
               >
-                <span>Kirim Pesan →</span>
+                <span>Kirim Pesan</span>
               </button>
             </form>
           </Reveal>

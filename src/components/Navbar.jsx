@@ -7,6 +7,7 @@ export default function Navbar() {
     { name: 'About', href: '#about' },
     { name: 'Skills', href: '#skills' },
     { name: 'Projects', href: '#projects' },
+    { name: 'Certificates', href: '#certificates' },
     { name: 'Contact', href: '#contact' },
   ]
 
@@ -18,17 +19,12 @@ export default function Navbar() {
     <header className="sticky top-0 z-50 w-full bg-white/50 backdrop-blur-md border-b border-white/60 transition-all duration-300 animate-navbar-enter">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
-          {/* Logo / Brand with Sky Blue Emblem */}
+          {/* Brand */}
           <a
             href="#home"
-            className="flex items-center gap-2.5 group focus-visible:ring-2 focus-visible:ring-[#0EA5E9] rounded-xl p-1 transition-all"
+            className="flex items-center group focus-visible:ring-2 focus-visible:ring-[#0EA5E9] rounded-xl p-1 transition-all"
             aria-label="Kembali ke Beranda Muhammad Affan Fahrezi"
           >
-            <img
-              src="/logo-sky.png"
-              alt="Icon Website Affan"
-              className="h-7 sm:h-8 w-auto object-contain transition-transform duration-300 group-hover:scale-110 drop-shadow-xs"
-            />
             <span className="font-extrabold text-2xl tracking-tight text-[#0F172A] group-hover:text-[#0EA5E9] transition-colors">
               Affan.
             </span>
@@ -53,7 +49,7 @@ export default function Navbar() {
               href="#contact"
               className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full text-sm font-semibold text-white bg-gradient-to-r from-[#211640] to-[#3B1F66] hover:from-[#191032] hover:to-[#2F1853] shadow-sm hover:shadow transition-all duration-200 active:scale-95"
             >
-              <span>Kolaborasi</span>
+              <span>Collaborate</span>
             </a>
           </div>
 
@@ -114,7 +110,7 @@ export default function Navbar() {
               onClick={handleLinkClick}
               className="mt-3 flex items-center justify-center gap-2 w-full py-3.5 px-4 rounded-full text-base font-semibold text-white bg-gradient-to-r from-[#211640] to-[#3B1F66] shadow-sm transition-colors"
             >
-              <span>Kolaborasi</span>
+              <span>Collaborate</span>
             </a>
           </nav>
         </div>

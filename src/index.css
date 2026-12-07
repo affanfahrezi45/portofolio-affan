@@ -3,7 +3,6 @@
 :root {
   --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, monospace;
-  --font-casual: 'Caveat', cursive, sans-serif;
 }
 
 /* Base resets & typography */
@@ -139,107 +138,6 @@ body {
   animation: swayLeftRight2 3.8s ease-in-out infinite 0.4s;
 }
 
-/* Detailed Small Blue Nature Falling Animations (Home Section Only) */
-@keyframes natureFall1 {
-  0% {
-    transform: translateY(-30px) translateX(0) rotate(0deg);
-    opacity: 0;
-  }
-  15% {
-    opacity: 0.95;
-  }
-  50% {
-    transform: translateY(45vh) translateX(18px) rotate(35deg);
-    opacity: 0.85;
-  }
-  85% {
-    opacity: 0.65;
-  }
-  100% {
-    transform: translateY(92vh) translateX(-10px) rotate(70deg);
-    opacity: 0;
-  }
-}
-
-@keyframes natureFall2 {
-  0% {
-    transform: translateY(-35px) translateX(0) rotate(0deg);
-    opacity: 0;
-  }
-  15% {
-    opacity: 0.9;
-  }
-  50% {
-    transform: translateY(40vh) translateX(-20px) rotate(-40deg);
-    opacity: 0.8;
-  }
-  85% {
-    opacity: 0.6;
-  }
-  100% {
-    transform: translateY(88vh) translateX(12px) rotate(-85deg);
-    opacity: 0;
-  }
-}
-
-@keyframes natureFall3 {
-  0% {
-    transform: translateY(-25px) translateX(0) rotate(0deg);
-    opacity: 0;
-  }
-  20% {
-    opacity: 0.95;
-  }
-  50% {
-    transform: translateY(50vh) translateX(22px) rotate(50deg);
-    opacity: 0.8;
-  }
-  85% {
-    opacity: 0.55;
-  }
-  100% {
-    transform: translateY(96vh) translateX(-8px) rotate(110deg);
-    opacity: 0;
-  }
-}
-
-@keyframes natureFall4 {
-  0% {
-    transform: translateY(-20px) translateX(0) rotate(0deg);
-    opacity: 0;
-  }
-  18% {
-    opacity: 0.9;
-  }
-  50% {
-    transform: translateY(42vh) translateX(-15px) rotate(-30deg);
-    opacity: 0.85;
-  }
-  80% {
-    opacity: 0.6;
-  }
-  100% {
-    transform: translateY(90vh) translateX(8px) rotate(-65deg);
-    opacity: 0;
-  }
-}
-
-.animate-nature-fall-1 {
-  animation: natureFall1 8s linear infinite;
-}
-
-.animate-nature-fall-2 {
-  animation: natureFall2 9.5s linear infinite;
-}
-
-.animate-nature-fall-3 {
-  animation: natureFall3 11s linear infinite;
-}
-
-.animate-nature-fall-4 {
-  animation: natureFall4 10s linear infinite;
-}
-
 /* Highly Noticeable Simultaneous Entrance (Left & Right Enter Together) */
 @keyframes slideInFromLeft {
   0% {
@@ -286,6 +184,59 @@ body {
   animation: navbarEnter 0.75s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
+/* Subtle Falling Snow (Home Section Only) */
+@keyframes snowFall1 {
+  0% {
+    transform: translateY(-20px) translateX(0);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.55;
+  }
+  50% {
+    transform: translateY(45vh) translateX(14px);
+    opacity: 0.45;
+  }
+  85% {
+    opacity: 0.35;
+  }
+  100% {
+    transform: translateY(95vh) translateX(-8px);
+    opacity: 0;
+  }
+}
+
+@keyframes snowFall2 {
+  0% {
+    transform: translateY(-25px) translateX(0);
+    opacity: 0;
+  }
+  18% {
+    opacity: 0.5;
+  }
+  50% {
+    transform: translateY(48vh) translateX(-16px);
+    opacity: 0.4;
+  }
+  85% {
+    opacity: 0.3;
+  }
+  100% {
+    transform: translateY(95vh) translateX(10px);
+    opacity: 0;
+  }
+}
+
+.animate-snow-1 {
+  animation: snowFall1 13s linear infinite;
+  will-change: transform, opacity;
+}
+
+.animate-snow-2 {
+  animation: snowFall2 16s linear infinite;
+  will-change: transform, opacity;
+}
+
 /* Smooth Scroll Reveal Animation */
 .reveal-on-scroll {
   opacity: 0;
@@ -308,13 +259,11 @@ body {
   .animate-spin-reverse,
   .animate-sway-x-1,
   .animate-sway-x-2,
-  .animate-nature-fall-1,
-  .animate-nature-fall-2,
-  .animate-nature-fall-3,
-  .animate-nature-fall-4,
   .animate-slide-in-left,
   .animate-slide-in-right,
-  .animate-navbar-enter {
+  .animate-navbar-enter,
+  .animate-snow-1,
+  .animate-snow-2 {
     animation: none;
     transform: none;
     opacity: 1;

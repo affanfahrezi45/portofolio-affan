@@ -14,7 +14,7 @@ export default function Footer() {
       role="contentinfo"
       aria-label="Footer Website"
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-5xl mx-auto px-6 sm:px-10 lg:px-12">
         {/* Single Unified Industry-Standard Bar */}
         <Reveal className="flex flex-col sm:flex-row items-center justify-between gap-4">
           
