@@ -29,6 +29,15 @@ const TECHNOLOGIES = [
     ),
   },
   {
+    name: 'TypeScript',
+    icon: (
+      <svg className="w-5 h-5 sm:w-6 sm:h-6 shrink-0" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <rect width="32" height="32" rx="6" fill="#3178C6" />
+        <path d="M18.6 25.1c.9.5 2.1.9 3.5.9 3.1 0 5.1-1.6 5.1-4.4 0-2.5-1.4-3.7-3.8-4.7l-.9-.4c-1.5-.6-2.1-1.1-2.1-2.2 0-1 .8-1.8 2.2-1.8 1.1 0 2 .4 2.6.8l.8-2.5c-.8-.5-1.8-.8-3.3-.8-3.1 0-5 1.9-5 4.2 0 2.3 1.3 3.6 3.6 4.5l.8.3c1.5.7 2.4 1.2 2.4 2.5 0 1.2-.9 2.1-2.5 2.1-1.5 0-2.7-.5-3.5-1.2l-.9 2.7zM6.4 15.8h4v10.2h3.4V15.8h4V13H6.4v2.8z" fill="#FFFFFF" />
+      </svg>
+    ),
+  },
+  {
     name: 'Tailwind CSS',
     icon: (
       <svg className="w-5 h-5 sm:w-6 sm:h-6 shrink-0" viewBox="0 0 32 32" fill="none" aria-hidden="true">

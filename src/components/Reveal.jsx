@@ -4,6 +4,7 @@ export default function Reveal({
   children,
   className = '',
   delay = 0,
+  variant = 'mask',
   as: Tag = 'div',
 }) {
   const ref = useRef(null)
@@ -13,25 +14,54 @@ export default function Reveal({
     const node = ref.current
     if (!node) return
 
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setIsVisible(true)
-          observer.unobserve(node)
-        }
-      },
-      { threshold: 0.12, rootMargin: '0px 0px -30px 0px' }
-    )
+    let observer
+    const checkVisible = () => {
+      const rect = node.getBoundingClientRect()
+      if (rect.top <= window.innerHeight + 60 && rect.bottom >= 0) {
+        setIsVisible(true)
+        if (observer) observer.disconnect()
+        window.removeEventListener('scroll', checkVisible)
+        return true
+      }
+      return false
+    }
 
-    observer.observe(node)
-    return () => observer.disconnect()
+    if (checkVisible()) return
+
+    window.addEventListener('scroll', checkVisible, { passive: true })
+
+    if (typeof IntersectionObserver !== 'undefined') {
+      observer = new IntersectionObserver(
+        ([entry]) => {
+          if (entry.isIntersecting) {
+            setIsVisible(true)
+            observer.disconnect()
+            window.removeEventListener('scroll', checkVisible)
+          }
+        },
+        { threshold: 0.01, rootMargin: '60px 0px 60px 0px' }
+      )
+      observer.observe(node)
+    }
+
+    return () => {
+      if (observer) observer.disconnect()
+      window.removeEventListener('scroll', checkVisible)
+    }
   }, [])
+
+  const baseClass = variant === 'mask' ? 'reveal-mask' : 'reveal-on-scroll'
+  const delayStyle = delay
+    ? variant === 'mask'
+      ? { animationDelay: `${delay}ms` }
+      : { transitionDelay: `${delay}ms` }
+    : undefined
 
   return (
     <Tag
       ref={ref}
-      className={`reveal-on-scroll ${isVisible ? 'is-visible' : ''} ${className}`}
-      style={delay ? { transitionDelay: `${delay}ms` } : undefined}
+      className={`${baseClass} ${isVisible ? 'is-visible' : ''} ${className}`}
+      style={delayStyle}
     >
       {children}
     </Tag>

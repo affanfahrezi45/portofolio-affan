@@ -33,11 +33,11 @@ export default function HeroSection() {
       <div className="w-full max-w-5xl mx-auto px-6 sm:px-10 lg:px-12 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
 
-          {/* Left Column: Enters From LEFT (Simultaneous Entrance) */}
-          <div className="order-2 lg:order-1 lg:col-span-7 flex flex-col items-start text-left animate-slide-in-left">
+          {/* Left Column: Staggered Mask Reveal Entrance */}
+          <div className="order-2 lg:order-1 lg:col-span-7 flex flex-col items-start text-left">
 
             {/* 1. Role Badge */}
-            <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/75 backdrop-blur-md border border-white/85 text-xs sm:text-sm font-semibold text-[#2D1B69] mb-4 shadow-2xs">
+            <div className="animate-mask-reveal inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/75 backdrop-blur-md border border-white/85 text-xs sm:text-sm font-semibold text-[#2D1B69] mb-4 shadow-2xs">
               <span className="w-2 h-2 rounded-full bg-[#2D1B69] animate-pulse" />
               <span>Frontend Developer</span>
               <span className="text-[#2D1B69]/30">•</span>
@@ -45,18 +45,18 @@ export default function HeroSection() {
             </div>
 
             {/* 2. Headline H1 (Sized proportionally to profile photo) */}
-            <h1 className="text-3xl sm:text-4xl lg:text-[2.65rem] font-extrabold tracking-tight text-[#0F172A] leading-[1.16] mb-4">
+            <h1 className="animate-mask-reveal-delay-1 text-3xl sm:text-4xl lg:text-[2.65rem] font-extrabold tracking-tight text-[#0F172A] leading-[1.16] mb-4">
               Halo, Saya <br className="hidden sm:inline" />
               <span className="text-[#2D1B69]">Muhammad Affan Fahrezi</span>
             </h1>
 
             {/* 3. Sub-headline Narrative */}
-            <p className="text-sm sm:text-base text-[#475569] leading-relaxed max-w-[54ch] mb-7 font-normal">
+            <p className="animate-mask-reveal-delay-2 text-sm sm:text-base text-[#475569] leading-relaxed max-w-[54ch] mb-7 font-normal">
               Mahasiswa Fakultas Teknik di Universitas Negeri Semarang jurusan Pendidikan Teknik Informatika dan Komputer.
             </p>
 
             {/* 4. Action Buttons */}
-            <div className="flex flex-wrap items-center gap-4 w-full sm:w-auto">
+            <div className="animate-mask-reveal-delay-3 flex flex-wrap items-center gap-4 w-full sm:w-auto">
               <a
                 href="#projects"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-3.5 rounded-full text-base font-semibold text-white bg-gradient-to-r from-[#211640] to-[#3B1F66] hover:from-[#191032] hover:to-[#2F1853] shadow-md hover:shadow-lg transition-all duration-200 active:scale-95"
@@ -73,14 +73,14 @@ export default function HeroSection() {
             </div>
           </div>
 
-          {/* Right Column: Enters From RIGHT (Simultaneous Entrance with Left Side) */}
-          <div className="order-1 lg:order-2 lg:col-span-5 flex items-center justify-center lg:justify-end animate-slide-in-right">
+          {/* Right Column: Image Mask Reveal Entrance */}
+          <div className="order-1 lg:order-2 lg:col-span-5 flex items-center justify-center lg:justify-end">
 
             {/* Flex Container: Profile Photo with Framework Icons Flanking the RIGHT SIDE */}
             <div className="flex items-center gap-5 sm:gap-7">
 
               {/* Profile Photo Card */}
-              <div className="w-[210px] sm:w-[250px] lg:w-[265px] aspect-square rounded-3xl overflow-hidden shadow-xl border-2 border-white/85 bg-white/40 shrink-0 transition-transform duration-300 hover:scale-[1.01]">
+              <div className="animate-mask-reveal-image w-[210px] sm:w-[250px] lg:w-[265px] aspect-square rounded-3xl overflow-hidden shadow-xl border-2 border-white/85 bg-white/40 shrink-0 transition-transform duration-300 hover:scale-[1.01]">
                 <img
                   src="/profile.jpg"
                   alt="Foto Profil Muhammad Affan Fahrezi"
@@ -91,7 +91,7 @@ export default function HeroSection() {
 
               {/* 4 Framework Icons Placed to the RIGHT SIDE */}
               <div
-                className="flex flex-col gap-6 sm:gap-7 shrink-0 select-none items-center"
+                className="animate-mask-reveal-delay-2 flex flex-col gap-6 sm:gap-7 shrink-0 select-none items-center"
                 aria-label="Framework Frontend Favorit"
               >
                 <div

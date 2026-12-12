@@ -237,7 +237,54 @@ body {
   will-change: transform, opacity;
 }
 
-/* Smooth Scroll Reveal Animation */
+/* Mask Reveal Animations (Hero Initial Load) */
+@keyframes maskRevealUp {
+  0% {
+    opacity: 0;
+    clip-path: inset(0 0 100% 0);
+    transform: translateY(22px);
+  }
+  100% {
+    opacity: 1;
+    clip-path: inset(-24px -24px -24px -24px);
+    transform: translateY(0);
+  }
+}
+
+@keyframes maskRevealImage {
+  0% {
+    opacity: 0;
+    clip-path: inset(100% 0 0 0 round 1.5rem);
+    transform: scale(1.06);
+  }
+  100% {
+    opacity: 1;
+    clip-path: inset(0 0 0 0 round 1.5rem);
+    transform: scale(1);
+  }
+}
+
+.animate-mask-reveal {
+  animation: maskRevealUp 0.85s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-mask-reveal-delay-1 {
+  animation: maskRevealUp 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.12s both;
+}
+
+.animate-mask-reveal-delay-2 {
+  animation: maskRevealUp 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.24s both;
+}
+
+.animate-mask-reveal-delay-3 {
+  animation: maskRevealUp 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.34s both;
+}
+
+.animate-mask-reveal-image {
+  animation: maskRevealImage 1.05s cubic-bezier(0.22, 1, 0.36, 1) 0.14s both;
+}
+
+/* Smooth Scroll Mask Reveal Animation */
 .reveal-on-scroll {
   opacity: 0;
   transform: translateY(22px);
@@ -252,6 +299,15 @@ body {
   transform: translateY(0);
 }
 
+.reveal-mask {
+  opacity: 0;
+  transform: translateY(18px);
+}
+
+.reveal-mask.is-visible {
+  animation: maskRevealUp 0.85s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
 /* Accessible Reduced Motion Support */
 @media (prefers-reduced-motion: reduce) {
   .tech-marquee__track,
@@ -263,15 +319,23 @@ body {
   .animate-slide-in-right,
   .animate-navbar-enter,
   .animate-snow-1,
-  .animate-snow-2 {
+  .animate-snow-2,
+  .animate-mask-reveal,
+  .animate-mask-reveal-delay-1,
+  .animate-mask-reveal-delay-2,
+  .animate-mask-reveal-delay-3,
+  .animate-mask-reveal-image {
     animation: none;
     transform: none;
+    clip-path: none;
     opacity: 1;
   }
 
-  .reveal-on-scroll {
+  .reveal-on-scroll,
+  .reveal-mask {
     opacity: 1;
     transform: none;
+    clip-path: none;
     transition: none;
   }
 }
