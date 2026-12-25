@@ -8,10 +8,10 @@ export default function ProjectsSection() {
     {
       id: '01',
       title: 'FlorisaStoria',
-      category: 'Web Interaktif · React + Vite',
+      category: 'Landing Page · React + Vite',
       imageSrc: '/florisastoria.jpg',
       imageAlt: 'Tampilan Antarmuka Proyek FlorisaStoria',
-      desc: 'Web cerita interaktif bertema botani dengan animasi kelopak jatuh berbasis CSS, katalog makna bunga, serta pengalihan tema gelap (Mode Teduh).',
+      desc: 'Landing page bertema botani dengan animasi kelopak jatuh berbasis CSS, katalog makna bunga, serta pengalihan tema gelap (Mode Teduh).',
       techStack: ['React.js', 'Tailwind CSS', 'Vite', 'CSS Animations'],
       githubUrl: 'https://github.com/affanfahrezi45/florisastoria',
     },
@@ -24,6 +24,16 @@ export default function ProjectsSection() {
       desc: 'Direktori web kurasi kuliner pesisir, kedai kopi, wisata, dan sentra ukir Jepara dengan fitur pencarian instan serta widget waktu WIB dan cuaca lokal.',
       techStack: ['React.js', 'Next.js', 'Tailwind CSS', 'SSR / SSG'],
       githubUrl: 'https://github.com/affanfahrezi45/katalog-umkm',
+    },
+    {
+      id: '03',
+      title: 'Bakery Citra Rasa',
+      category: 'Landing Page · React + Vite',
+      imageSrc: '/bakerycitrarasa.jpg',
+      imageAlt: 'Tampilan Antarmuka Proyek Bakery Citra Rasa',
+      desc: 'Landing page toko roti sourdough dan pastry dengan etalase enam menu pagi, peta lokasi di Pengkol Jepara, FAQ akordeon, animasi scroll reveal, serta smooth scroll Lenis.',
+      techStack: ['React.js', 'Tailwind CSS', 'Vite', 'Lenis'],
+      githubUrl: 'https://github.com/affanfahrezi45/bakery-citra-rasa',
     },
   ]
 
@@ -39,7 +49,7 @@ export default function ProjectsSection() {
             Proyek Utama
           </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-[#0F172A] tracking-tight">
-              Dua Aplikasi Web React &amp; Next.js
+              Tiga Aplikasi Web React &amp; Next.js
             </h2>
             <p className="text-base text-[#475569] mt-2 max-w-[60ch]">
               Kode sumber tersedia di GitHub dan bisa dilihat langsung lewat pratinjau antarmuka.
