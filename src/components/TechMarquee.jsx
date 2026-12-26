@@ -57,15 +57,6 @@ const TECHNOLOGIES = [
     ),
   },
   {
-    name: 'Next.js',
-    icon: (
-      <svg className="w-5 h-5 sm:w-6 sm:h-6 shrink-0" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-        <circle cx="16" cy="16" r="15" fill="#0F172A" />
-        <path d="M22.5 23.5L13.2 11H11v11h2.2v-7.8l7.8 10.4c.5-.3 1-.7 1.5-1.1zM20.2 11h2.2v8.5l-2.2-3V11z" fill="#FFFFFF" />
-      </svg>
-    ),
-  },
-  {
     name: 'Vue.js',
     icon: (
       <svg className="w-5 h-5 sm:w-6 sm:h-6 shrink-0" viewBox="0 0 32 32" fill="none" aria-hidden="true">
@@ -96,7 +87,7 @@ function MarqueeItems({ hidden = false }) {
 
 export default function TechMarquee() {
   return (
-    <div className="max-w-5xl mx-auto px-6 sm:px-10 lg:px-12 py-4 sm:py-6 overflow-hidden" aria-label="Daftar Teknologi Frontend">
+    <div className="w-full max-w-5xl mx-auto px-6 sm:px-10 lg:px-12 py-4 sm:py-6 overflow-hidden" aria-label="Daftar Teknologi Frontend">
       <div className="tech-marquee py-1" role="region" aria-label="Teknologi Utama">
         <div className="tech-marquee__track">
           <MarqueeItems />

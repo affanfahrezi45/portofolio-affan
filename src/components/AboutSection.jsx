@@ -14,14 +14,14 @@ const FOCUS_STACK = [
     desc: 'Membangun komponen UI yang modular dan mengelola state agar antarmuka tetap interaktif.',
   },
   {
-    name: 'Next.js',
+    name: 'Vue.js',
     icon: (
       <svg className="w-6 h-6 shrink-0" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-        <circle cx="16" cy="16" r="14" fill="#0F172A" />
-        <path d="M22 22.8L13.3 11.2H11.2V21.5H13.3V14.2L20.6 23.9C21.1 23.6 21.6 23.2 22 22.8ZM19.8 11.2H21.9V19.1L19.8 16.3V11.2Z" fill="#FFFFFF" />
+        <path d="M2.667 4.667L16 27.733 29.333 4.667h-5.066L16 19.2 7.733 4.667H2.667z" fill="#42B883" />
+        <path d="M7.733 4.667L16 19.2l8.267-14.533h-4.8L16 11.2l-3.467-6.533H7.733z" fill="#35495E" />
       </svg>
     ),
-    desc: 'Mengatur routing halaman dan rendering SSR/SSG untuk pemuatan cepat serta struktur SEO.',
+    desc: 'Menyusun komponen antarmuka reaktif dengan sintaks template dan Composition API yang ringkas.',
   },
   {
     name: 'Tailwind',
@@ -38,10 +38,10 @@ export default function AboutSection() {
   return (
     <section
       id="about"
-      className="pt-16 pb-14 md:pt-24 md:pb-20 relative"
+      className="scroll-mt-16 py-20 md:py-28 lg:min-h-screen lg:flex lg:items-center relative"
       aria-label="Tentang Muhammad Affan Fahrezi"
     >
-      <div className="max-w-5xl mx-auto px-6 sm:px-10 lg:px-12">
+      <div className="w-full max-w-5xl mx-auto px-6 sm:px-10 lg:px-12">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           <Reveal className="lg:col-span-6 flex flex-col items-start">
             <span className="text-xs font-mono font-semibold uppercase tracking-widest text-[#2D1B69] mb-3 px-3.5 py-1 rounded-full bg-white/70 backdrop-blur-md border border-white/80 shadow-2xs">
@@ -55,7 +55,7 @@ export default function AboutSection() {
                 Saya <strong className="text-[#0F172A] font-semibold">Muhammad Affan Fahrezi</strong>, mahasiswa Pendidikan Teknik Informatika dan Komputer yang tertarik di bidang Frontend Development.
               </p>
               <p>
-                Saya suka menerjemahkan rancangan antarmuka menjadi halaman web yang bisa langsung dibuka dan dicoba pengguna—mulai dari struktur HTML semantik, styling responsif dengan Tailwind CSS, hingga komponen interaktif di React.js dan Next.js.
+                Saya suka menerjemahkan rancangan antarmuka menjadi halaman web yang bisa langsung dibuka dan dicoba pengguna—mulai dari struktur HTML semantik, styling responsif dengan Tailwind CSS, hingga komponen interaktif di React.js dan Vue.js.
               </p>
             </div>
           </Reveal>
@@ -67,7 +67,7 @@ export default function AboutSection() {
                   key={item.name}
                   className="flex items-start gap-3.5 p-4 sm:p-5 rounded-2xl bg-white/30 hover:bg-white/50 backdrop-blur-md border border-white/70 shadow-2xs transition-all duration-200"
                 >
-                  <div className="mt-0.5 shrink-0">{item.icon}</div>
+                  {item.icon && <div className="mt-0.5 shrink-0">{item.icon}</div>}
                   <div className="flex flex-col gap-1">
                     <span className="text-base font-bold text-[#0F172A]">
                       {item.name}

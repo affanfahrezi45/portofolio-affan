@@ -35,7 +35,7 @@ export default function ContactSection() {
   return (
     <section
       id="contact"
-      className="py-16 md:py-24 relative overflow-hidden"
+      className="scroll-mt-16 py-16 md:py-24 relative overflow-hidden"
       aria-label="Kontak dan Kolaborasi"
     >
       <div className="max-w-5xl mx-auto px-6 sm:px-10 lg:px-12">
@@ -85,7 +85,7 @@ export default function ContactSection() {
 
               {/* 2. LinkedIn Pill */}
               <a
-                href="https://www.linkedin.com/in/muhammad-affan-fahrezi-3b8857416"
+                href="https://www.linkedin.com/in/affanfahrezi"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full p-4 rounded-2xl bg-white/75 backdrop-blur-md border border-white/85 shadow-2xs hover:bg-white hover:shadow-xs hover-lift transition-all flex items-center gap-3.5 text-[#0F172A] group cursor-pointer"
@@ -97,7 +97,7 @@ export default function ContactSection() {
                   </svg>
                 </div>
                 <span className="text-sm sm:text-base font-semibold group-hover:text-[#0A66C2] transition-colors truncate">
-                  linkedin.com/in/muhammad-affan-fahrezi
+                  linkedin.com/in/affanfahrezi
                 </span>
               </a>
 

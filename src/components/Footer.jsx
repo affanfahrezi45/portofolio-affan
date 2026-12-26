@@ -10,7 +10,7 @@ export default function Footer() {
 
   return (
     <footer
-      className="w-full py-7 sm:py-8 border-t border-[#2D1B69]/10 relative bg-white/35 backdrop-blur-md"
+      className="w-full pt-7 pb-24 sm:pt-8 md:pb-8 border-t border-[#2D1B69]/10 relative bg-white/35 backdrop-blur-md"
       role="contentinfo"
       aria-label="Footer Website"
     >
@@ -30,7 +30,7 @@ export default function Footer() {
             
             {/* 1. LinkedIn */}
             <a
-              href="https://www.linkedin.com/in/muhammad-affan-fahrezi-3b8857416"
+              href="https://www.linkedin.com/in/affanfahrezi"
               target="_blank"
               rel="noopener noreferrer"
               title="LinkedIn"

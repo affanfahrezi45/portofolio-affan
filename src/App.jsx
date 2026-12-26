@@ -23,10 +23,10 @@ export default function App() {
         {/* 3. Skills / Tech Stack */}
         <section
           id="skills"
-          className="py-12 md:py-16 relative"
+          className="scroll-mt-16 py-20 md:py-28 lg:min-h-[75vh] lg:flex lg:flex-col lg:justify-center relative"
           aria-label="Keahlian dan Tech Stack Frontend"
         >
-          <div className="max-w-5xl mx-auto px-6 sm:px-10 lg:px-12 mb-4">
+          <div className="w-full max-w-5xl mx-auto px-6 sm:px-10 lg:px-12 mb-4">
             <Reveal className="flex flex-col items-start">
               <span className="text-xs font-mono font-semibold uppercase tracking-widest text-[#2D1B69] mb-2 px-3.5 py-1 rounded-full bg-white/70 backdrop-blur-md border border-white/80 shadow-2xs">
                 Tech Stack
@@ -37,7 +37,7 @@ export default function App() {
             </Reveal>
           </div>
 
-          <Reveal delay={100}>
+          <Reveal delay={100} className="w-full">
             <TechMarquee />
           </Reveal>
         </section>

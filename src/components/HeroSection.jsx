@@ -16,7 +16,7 @@ export default function HeroSection() {
   return (
     <section
       id="home"
-      className="relative py-12 md:py-20 lg:min-h-[calc(100vh-5rem)] lg:flex lg:items-center overflow-hidden"
+      className="relative pt-24 pb-12 md:pt-28 md:pb-20 lg:min-h-screen lg:flex lg:items-center overflow-hidden"
       aria-label="Perkenalan Utama"
     >
       {/* Subtle Falling Snow (Home Section Only) */}

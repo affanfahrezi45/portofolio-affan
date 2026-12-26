@@ -37,7 +37,7 @@ export default function CertificatesSection() {
   return (
     <section
       id="certificates"
-      className="py-14 md:py-20 relative"
+      className="scroll-mt-16 py-14 md:py-20 relative"
       aria-label="Sertifikat Kompetensi"
     >
       <div className="max-w-5xl mx-auto px-6 sm:px-10 lg:px-12">
